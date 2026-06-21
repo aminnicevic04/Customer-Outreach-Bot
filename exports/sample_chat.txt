@@ -1,0 +1,19 @@
+[9. 10. 2024. 00:07:00] KOD: \u200EPoruke i pozivi zaštićeni su sveobuhvatnim šifriranjem.
+[9. 10. 2024. 00:07:00] KOD: \u200EIzradili ste grupu “DEMO”
+[9. 10. 2024. 09:12:31] Operater: \u200Eslika izostavljena
+[9. 10. 2024. 09:14:02] Operater: 1.
+Petar Petrović
+Ulica Slobode 12
+21000 Novi Sad
+0641234567
+Caj 2 kom 2500
+[9. 10. 2024. 09:15:48] Operater: Ime i prezime: Jovana Jovanović
+Mob: 069/1234568
+Adresa: Bulevar bb, Beograd
+[9. 10. 2024. 09:20:11] Operater: Marko Marković
+Tel.0631234569
+[9. 10. 2024. 09:21:03] Operater: \u200EOva poruka je izbrisana
+[9. 10. 2024. 09:25:40] Operater: Novi Sad
+0651234570
+[9. 10. 2024. 09:30:15] Operater: Ана Анић
+066 1234571 <Ova je poruka uređena>

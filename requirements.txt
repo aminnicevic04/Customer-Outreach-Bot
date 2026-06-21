@@ -1,0 +1,8 @@
+# The extraction pipeline (parser/database/utils) is standard-library only.
+# These are needed for the sender and webhook receiver.
+requests>=2.31
+python-dotenv>=1.0
+
+# Webhook receiver (api/webhook.py)
+fastapi>=0.110
+uvicorn>=0.29

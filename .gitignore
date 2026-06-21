@@ -1,0 +1,36 @@
+# Secrets / environment
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+ENV/
+
+# Databases
+*.db
+
+# Local data artifacts (real customer exports stay out of git)
+exports/*
+!exports/sample_chat.txt
+
+# Logs
+logs/
+*.log
+
+# Tunnels / local dev config
+cloudflared/
+*.cloudflared.yml
+tunnel.yml
+ngrok.yml
+.ngrok*
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+.claude/
